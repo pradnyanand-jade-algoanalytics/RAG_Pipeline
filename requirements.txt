@@ -1,0 +1,9 @@
+fastapi
+langchain
+langgraph
+pydantic 
+langchain-groq
+chromadb
+langchain-chroma
+langchain-huggingface
+sentence-transformers
